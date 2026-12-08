@@ -1,6 +1,4 @@
 ## Documentation
 
-You can see below the API reference of this module.
-
-### `gen()`
+There is currently no API documentation. Refer to the [README.md](README.md) file for details.
 

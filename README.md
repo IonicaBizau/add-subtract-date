@@ -53,8 +53,6 @@ console.log(d = addSubtractDate.subtract(d, 1, "week"));
 
 ## :memo: Documentation
 
-### `gen()`
-
 The module exports an object containing two methods: `add`
 
 (goes in the future) and `subtract` (goes in the past).
